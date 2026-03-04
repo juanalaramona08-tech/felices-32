@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Cumpleaños Mamoi</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to bottom, #f7f9fc, #e6f0ff);
+        color: #333;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    section {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 30px;
+        animation: fadeIn 1.5s ease-in-out;
+    }
+
+    /* ESTA ES LA TIRA AZUL DEL INICIO */
+    .tira-azul {
+        width: 100%;
+        background: #007bff; /* Color azul de fondo */
+        padding: 40px 0;    /* Espaciado arriba y abajo */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* ESTE ES EL TEXTO DENTRO DE LA TIRA */
+    .tira-azul h1 {
+        color: #ffffff !important; /* COLOR BLANCO */
+        font-weight: 900;          /* MUY NEGRITA */
+        margin: 0;
+        font-size: 2.8rem;         /* Tamaño de letra llamativo */
+        text-transform: uppercase; /* Todo en mayúsculas */
+        letter-spacing: 2px;       /* Un poco de espacio entre letras para que luzca mejor */
+    }
+
+    h2 {
+        font-weight: 400;
+        margin-top: 20px;
+    }
+
+    img {
+        max-width: 90%;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        margin: 15px 0;
+    }
+
+    .spotify {
+        background: #121212;
+        color: white;
+        border-radius: 20px;
+        padding: 20px;
+        width: 90%;
+        max-width: 400px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .spotify img {
+        width: 100%;
+        border-radius: 15px;
+    }
+
+    .button {
+        background: #1db954;
+        color: white;
+        padding: 12px 25px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: bold;
+        display: inline-block;
+        margin-top: 15px;
+        transition: 0.3s;
+    }
+
+    .button:hover {
+        transform: scale(1.05);
+    }
+
+    .video-btn {
+        background: #007bff;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .footer {
+        font-size: 0.9rem;
+        opacity: 0.6;
+        margin-top: 20px;
+        padding-bottom: 20px;
+    }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+<section style="padding:0; min-height: auto;">
+    
+    <div class="tira-azul">
+        <h1>🎉FELIZ CUMPLEAÑOS MAMOI🎉</h1>
+    </div>
+
+<div style="padding:30px;">
+        <h2>Espero que cumplas muchos años más y que yo pueda seguir celebrándolos contigo❤️</h2>
+    <img src="cumple.jpeg" 
+             alt="Foto especial" 
+             style="width: 100%; max-width: 400px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.15);">     
+   
+  
+</section>
+
+<section>
+    <h1 style="color:#007bff; font-weight: 800;">Te dedico esta canción 🎵</h1>
+    
+    <div class="spotify">
+        <img src="camila.jpeg" alt="Portada canción">
+        <h3>Bésame</h3>
+        <p>Camila</p>
+    </div>
+<a href="https://open.spotify.com/track/4LjyEL2sAQU7QZPC6GuTf6?si=DK_k01N9QOy79X_d-ZzQ-g" target="_blank" class="button">
+        Escucha esta canción
+    </a>
+</section>
+
+<section>
+    <h1 style="color:#007bff; font-weight: 800;">Para ti ❤️</h1>
+    <p style="max-width:500px; font-size:1.2rem; line-height:1.6; color:#444;">
+        Gracias por existir y por hacer que mis días tengan algo especial. No prometo perfección, pero sí sinceridad, compañía y ganas de seguir construyendo contigo. Desde que estás en mi vida, muchas cosas se sienten más bonitas, más ligeras y más reales. Me gusta cómo me haces sentir, cómo me escuchas, cómo compartimos risas y hasta los momentos más simples se vuelven memorias que quiero guardar.
+
+
+Que este cumpleaños marque el inicio de un año lleno de cosas bonitas, de metas cumplidas, de tranquilidad y de sueños que poco a poco se hagan realidad. Y que, si la vida nos lo permite, yo pueda seguir siendo parte de cada uno de esos momentos, acompañándote, apoyándote y celebrando cada paso que des.
+    </p>
+</section>
+
+<section>
+    <h1 style="color:#007bff; font-weight: 800;">Nuestros Momentos 📸</h1>
+    <img src="m1.jpeg" 
+             alt="Foto especial" 
+             style="width: 100%; max-width: 400px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.15);">
+     <img src="m2.jpeg" 
+             alt="Foto especial" 
+             style="width: 100%; max-width: 400px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.15);">
+</section>
+
+<style>
+  .footer-marvel {
+    background-color: #1a1a1b; 
+    color: #9c9c9c;           
+    text-align: center;       
+    padding: 30px 0;          
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;         
+    width: 100%;              
+    border-top: 1px solid #333; 
+}
+
+.footer-marvel p {
+    margin: 0;               
+    letter-spacing: 0.5px;    
+</style>
+
+<footer class="footer-marvel">
+    <p>&copy; Feliz cumpleaños 32 Mamoi!! Con amor SA2T ❤️</p>
+</footer>
+<script>
+    // Se activa automáticamente al abrir la página
+    window.onload = function() {
+        var end = Date.now() + (5 * 1000); // Duración de 5 segundos
+
+        (function frame() {
+            // Lanza fuegos artificiales desde la izquierda
+            confetti({
+                particleCount: 3,
+                angle: 60,
+                spread: 55,
+                origin: { x: 0 },
+                colors: ['#ff0000', '#00ff00', '#0000ff', '#ffff00', '#ff00ff']
+            });
+            // Lanza fuegos artificiales desde la derecha
+            confetti({
+                particleCount: 3,
+                angle: 120,
+                spread: 55,
+                origin: { x: 1 },
+                colors: ['#ff0000', '#00ff00', '#0000ff', '#ffff00', '#ff00ff']
+            });
+
+            if (Date.now() < end) {
+                requestAnimationFrame(frame);
+            }
+        }());
+    };
+</script>
+</body>
+</html>
